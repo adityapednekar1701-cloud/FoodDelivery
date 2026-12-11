@@ -1,0 +1,8 @@
+target
+bin
+.git
+.idea
+.settings
+.classpath
+.project
+HELP.md
